@@ -1,0 +1,43 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+.parent{
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.parent div{
+    background-color: #eeee;
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+}
+
+/*  medium screens */
+@media (min-width: 992px) {
+    .parent div{
+        width: calc(50% - 10px);
+    }
+    h3{
+        color: red;
+    }
+}
+
+/* large screen */
+@media (min-width: 1200px){
+    .parent div{
+        width: calc(25% - 10px); 
+    }
+    h3{
+        color: rgb(20, 122, 122);
+    }
+}
+
+
+
+
+
+

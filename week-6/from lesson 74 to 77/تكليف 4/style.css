@@ -1,0 +1,110 @@
+div{
+    color: rgb(39, 38, 38);
+    width: 400px;
+    height: 400px;
+    margin: 20px auto;
+    font-size: 300px;
+    font-family: "Cairo", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+div::after,
+div::before{
+    position: absolute;
+    content: "";
+    width: 15px;
+    height: 15px;
+    background-color: orange;
+}
+div::after{
+    top: 205px;
+    left: 400px;
+
+    animation-name: move-e-go , move-e-back;
+    animation-delay: 4s , 8s;
+    animation-duration: 4s ,2s;
+    animation-timing-function: linear , linear;
+    animation-iteration-count: 1, 1;
+    animation-fill-mode: forwards , forwards;  
+}
+
+div::before{
+    bottom: 230px;
+    right: 365px;
+
+    animation-name: move-l;
+    animation-delay: 1s;
+    animation-duration: 4s;
+    animation-timing-function: linear;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+}
+@keyframes move-l{
+    0% {
+        bottom: 230px;
+        right: 365px;
+    }
+    30% {
+        bottom: 230px;
+        right: 455px;
+    }
+    60% {
+        bottom: 410px;
+        right: 455px;
+        opacity: 1;
+    }
+    100%{
+        bottom: 410px;
+        right: 455px;
+        opacity: 0;
+    }
+
+}
+@keyframes move-e-go{
+    0% {
+        top: 205px;
+        left: 400px;
+    }
+    15%{
+        top: 205px; 
+        left: 295px;
+    }
+    30%{
+        top: 298px;
+        left: 295px;
+    }
+    45%{
+        top: 298px; 
+        left: 380px;
+    }
+    60%{
+        top: 298px;
+        left: 295px;
+    }
+    75%{
+        top: 392px;
+        left: 295px;
+    }
+    100%{
+        top: 392px;
+        left: 400px;
+    }   
+}
+@keyframes move-e-back{
+    0%{
+        top: 392px;
+        left: 400px;
+    }
+    50%{
+        top: 392px;
+        left: 295px;
+    }
+    70%{
+        top: 205px;
+        left: 295px;
+    }
+    100%{
+         top: 205px;
+        left: 400px;
+    }
+}

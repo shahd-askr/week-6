@@ -1,0 +1,41 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+:root{
+    --back-color: #dfdfdfee;
+}
+.arrow{
+    padding: 10px;
+    width: 200px;
+    margin: 30px auto;
+    background-color: var(--back-color);
+    position: relative;
+}
+.arrow::after{
+    content: " ";
+    position: absolute;
+    width: 0px;
+    height: 0px;
+    border-width: 10px;
+    border-style: solid;
+}
+.top::after{
+    border-color: transparent transparent var(--back-color) transparent;
+    top: -20px;
+    left: 85px;
+}
+.right::after{
+    border-color: transparent transparent transparent var(--back-color);
+    right: -20px;
+}
+.bottom::after{
+    border-color: var(--back-color) transparent transparent;
+    bottom: -20px;
+    left: 85px;
+}
+.left::after{
+    border-color: transparent var(--back-color) transparent transparent;
+    left: -20px;
+}

@@ -1,0 +1,6 @@
+div[title="Hello"] ,
+div[title="HTML"] ,
+p + div + div + div[title="Elzero"]
+{
+    color: red;
+}

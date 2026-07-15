@@ -1,0 +1,107 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+div{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    border: 8px solid rgb(32, 104, 220);
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    border-bottom-color: transparent;
+
+
+    animation: spin 1s linear infinite;
+    -webkit-animation: spin 1s linear infinite;
+    animation-play-state: paused;
+}
+div::after
+,div::before{
+    position: absolute;
+    content: "";
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    margin: 5px;
+
+
+}
+div::after{
+     width: 60px;
+     height: 60px;
+     border: 8px solid rgb(233, 105, 13);
+     top: -25px;
+     left: -25px;
+     border-bottom-color: transparent;
+
+     animation: spinTwo 2s linear infinite;
+     -webkit-animation: spinTwo 2s linear infinite;
+     animation-play-state: paused;
+}
+div::before{
+    width: 80px;
+    height: 80px;
+    border: 8px solid rgb(0, 0, 0);
+    top: -35px;
+    left: -35px;
+    border-bottom-color: transparent;
+    animation: spinTwo 4s linear infinite;
+    -webkit-animation: spinTwo 4s linear infinite;
+    animation-play-state: paused;
+}
+div:hover{
+    animation-play-state: running;
+}
+div:hover::before ,
+div:hover::after{
+    animation-play-state: running;
+    
+}
+
+@keyframes spin{
+    from {
+        transform: translate(-50% , -50%) rotate(0deg)    ;
+        -webkit-transform: translate(-50% , -50%) rotate(0deg)    ;
+        -moz-transform: translate(-50% , -50%) rotate(0deg)    ;
+        -ms-transform: translate(-50% , -50%) rotate(0deg)    ;
+        -o-transform: translate(-50% , -50%) rotate(0deg)    ;
+}
+
+    to{
+        transform: translate(-50% , -50%) rotate(360deg);
+        -webkit-transform: translate(-50% , -50%) rotate(360deg);
+        -moz-transform: translate(-50% , -50%) rotate(360deg);
+        -ms-transform: translate(-50% , -50%) rotate(360deg);
+        -o-transform: translate(-50% , -50%) rotate(360deg);
+}
+}
+@keyframes spinTwo{
+    from {
+        transform:rotate(0deg)    ;
+        -webkit-transform:rotate(0deg)    ;
+        -moz-transform:rotate(0deg)    ;
+        -ms-transform:rotate(0deg)    ;
+        -o-transform:rotate(0deg)    ;
+}
+
+    to{
+        transform:rotate(360deg);
+        -webkit-transform:rotate(360deg);
+        -moz-transform:rotate(360deg);
+        -ms-transform:rotate(360deg);
+        -o-transform:rotate(360deg);
+}
+}
+
+
+

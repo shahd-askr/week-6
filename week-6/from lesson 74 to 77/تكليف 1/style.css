@@ -1,0 +1,75 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+div{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    border: 8px solid rgb(148, 35, 53);
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    border-left-color: transparent;
+
+    animation-name: spin;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+div::after
+,div::before{
+    position: absolute;
+    content: "";
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    margin: 5px;
+    
+    
+}
+div::after{
+    width: 60px;
+    height: 60px;
+    border: 8px solid blue;
+    border-right-color: transparent;
+    top: -25px;
+    left: -25px;
+}
+div::before{
+    width: 80px;
+    height: 80px;
+    border: 8px solid rgb(161, 242, 12);
+    border-top-color: transparent;
+    top: -35px;
+    left: -35px;
+    
+}
+div:hover{
+    animation-play-state: paused;
+}
+@keyframes spin{
+    from {
+        transform: rotate(0deg)    ;
+        -webkit-transform: rotate(0deg)    ;
+        -moz-transform: rotate(0deg)    ;
+        -ms-transform: rotate(0deg)    ;
+        -o-transform: rotate(0deg)    ;
+    }
+
+    to{
+        transform: rotate(360deg);
+        -webkit-transform: rotate(360deg);
+        -moz-transform: rotate(360deg);
+        -ms-transform: rotate(360deg);
+        -o-transform: rotate(360deg);
+}
+}
